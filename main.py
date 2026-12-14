@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "My wife and I don't argue anymore; we ask our AI assistant "
-    "who's right, then argue about whose prompt was biased."
+    "My wife and I stopped arguing and started asking our AI assistant "
+    "— now we argue about whose prompt was biased."
 )
 
 
